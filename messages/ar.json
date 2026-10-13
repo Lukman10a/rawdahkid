@@ -279,11 +279,12 @@
         "c4": "أقصى تداخل بين الأشقاء",
         "c5": "تطبيق خصم الباقة ١٥٪"
       },
-      "labels": {
-        "group": "فصل جماعي",
-        "oneOnOne": "فردي",
-        "yr": "/سنة",
-        "enrolNow": "سجل الآن"
+"labels": {
+        "group": "Group Class",
+        "oneOnOne": "1-on-1",
+        "yr": "/yr",
+        "mo": "/mo",
+        "enrolNow": "Enrol Now"
       }
     },
     "alacarte": {

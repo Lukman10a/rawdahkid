@@ -50,9 +50,9 @@ export function BundlesSection({
                   {t("bundles.labels.group")}
                 </div>
                 <div className="font-cormorant text-4xl text-midnight dark:text-cream">
-                  $4,500
+                  $375
                   <span className="text-lg text-midnight/60 dark:text-cream/60 font-sans">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
@@ -61,9 +61,9 @@ export function BundlesSection({
                   {t("bundles.labels.oneOnOne")}
                 </div>
                 <div className="font-cormorant text-2xl text-midnight/80 dark:text-cream/80">
-                  $7,500
+                  $625
                   <span className="text-sm font-sans text-midnight/60 dark:text-cream/60">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
@@ -146,9 +146,9 @@ export function BundlesSection({
                   {t("bundles.labels.group")}
                 </div>
                 <div className="font-cormorant text-4xl text-midnight dark:text-cream">
-                  $6,000
+                  $500
                   <span className="text-lg text-midnight/60 dark:text-cream/60 font-sans">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
@@ -157,9 +157,9 @@ export function BundlesSection({
                   {t("bundles.labels.oneOnOne")}
                 </div>
                 <div className="font-cormorant text-2xl text-midnight/80 dark:text-cream/80">
-                  $15,000
+                  $1,250
                   <span className="text-sm font-sans text-midnight/60 dark:text-cream/60">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
@@ -244,9 +244,9 @@ export function BundlesSection({
                   {t("bundles.labels.group")}
                 </div>
                 <div className="font-cormorant text-4xl text-gold">
-                  $8,925
+                  $744
                   <span className="text-lg text-midnight/60 dark:text-cream/60 font-sans">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
@@ -255,9 +255,9 @@ export function BundlesSection({
                   {t("bundles.labels.oneOnOne")}
                 </div>
                 <div className="font-cormorant text-2xl text-midnight/80 dark:text-cream/80">
-                  $19,125
+                  $1,594
                   <span className="text-sm font-sans text-midnight/60 dark:text-cream/60">
-                    {t("bundles.labels.yr")}
+                    {t("bundles.labels.mo")}
                   </span>
                 </div>
               </div>
