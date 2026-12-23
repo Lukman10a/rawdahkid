@@ -56,7 +56,7 @@ export default function AdminDashboard() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-3xl font-bold font-cinzel text-midnight dark:text-cream">
-            Knowledge Hub Posts
+            Kids Hub Posts
           </h1>
           <p className="text-midnight/60 dark:text-cream/60 mt-1">
             Manage and create posts for your knowledge base
@@ -175,7 +175,7 @@ export default function AdminDashboard() {
                         <Edit2 size={16} />
                       </Link>
                       <a
-                        href={`/knowledge-hub/${post.slug}`}
+                        href={`/kids-hub/${post.slug}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="p-2 hover:bg-gold/20 rounded transition-colors text-midnight dark:text-cream"

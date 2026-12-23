@@ -28,7 +28,7 @@ export default function Home() {
   const [testimonialIndex, setTestimonialIndex] = useState(0);
   const [billingPlan, setBillingPlan] = useState<
     "monthly" | "semester" | "annual"
-  >("annual");
+  >("monthly");
   const numTestimonials = testimonials.length;
 
   useEffect(() => {
@@ -415,9 +415,24 @@ export default function Home() {
                   {course.levels}
                 </p>
                 <div className="font-cormorant text-xl text-amber">
-                  {h("from_price", { price: course.price })}
-                  <span className="text-sm text-midnight/70 dark:text-muted">
-                    {h("fees.perYear")}
+                  {course.price === "$800" && (
+                    <span>
+                      $67{" "}
+                      <span className="text-sm text-midnight/70 dark:text-muted">
+                        /mo
+                      </span>
+                    </span>
+                  )}
+                  {course.price === "$1,500" && (
+                    <span>
+                      $125{" "}
+                      <span className="text-sm text-midnight/70 dark:text-muted">
+                        /mo
+                      </span>
+                    </span>
+                  )}
+                  <span className="text-xs text-midnight/60 dark:text-cream/60">
+                    {h("fees.perMonth")}
                   </span>
                 </div>
               </div>
@@ -512,7 +527,7 @@ export default function Home() {
             <div className="flex flex-wrap justify-center gap-4 text-xs font-sans tracking-wider uppercase text-midnight/50 mb-10">
               <button
                 onClick={() => setBillingPlan("monthly")}
-                className={`px-4 py-2 rounded-sm transition-colors ${billingPlan === "monthly" ? "bg-gold/10 text-gold font-bold border border-gold/20" : "bg-ivory/ dark:bg-midnight/ hover:bg-gold/5"}`}
+                className={`px-4 py-2 rounded-sm transition-colors ${billingPlan === "monthly" ? "bg-gold/10 text-gold font-bold border border-gold/20 bg-gold" : "bg-ivory/ dark:bg-midnight/ hover:bg-gold/5"}`}
               >
                 {h("fees.monthlyTag")}
               </button>

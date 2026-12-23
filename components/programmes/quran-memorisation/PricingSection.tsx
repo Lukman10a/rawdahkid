@@ -24,7 +24,7 @@ export default function PricingSection() {
             {t("t23")}
           </h3>
           <div className="font-cormorant text-5xl text-gold mb-6">
-            $800{" "}
+            $67{" "}
             <span className="text-xl text-midnight/60 dark:text-cream/60 font-sans">
               {t("t33")}
             </span>

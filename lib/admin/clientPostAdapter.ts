@@ -1,6 +1,6 @@
 /**
  * Client-side adapter to fetch admin posts from localStorage
- * Used by Knowledge Hub to display published articles
+ * Used by Kids Hub to display published articles
  */
 
 import { PostData } from './types';

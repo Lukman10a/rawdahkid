@@ -28,33 +28,33 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                 {[
                   {
                     name: t("alacarte.courses.quran"),
-                    group: "$800",
-                    oneOnOne: "$1,800",
+                    group: "$67",
+                    oneOnOne: "$150",
                   },
                   {
                     name: t("alacarte.courses.arabic"),
-                    group: "$800",
-                    oneOnOne: "$1,800",
+                    group: "$67",
+                    oneOnOne: "$150",
                   },
                   {
                     name: t("alacarte.courses.tawheed"),
-                    group: "$800",
-                    oneOnOne: "$1,500",
+                    group: "$67",
+                    oneOnOne: "$125",
                   },
                   {
                     name: t("alacarte.courses.fiqh"),
-                    group: "$800",
-                    oneOnOne: "$1,500",
+                    group: "$67",
+                    oneOnOne: "$125",
                   },
                   {
                     name: t("alacarte.courses.hadith"),
-                    group: "$800",
-                    oneOnOne: "$1,800",
+                    group: "$67",
+                    oneOnOne: "$150",
                   },
                   {
                     name: t("alacarte.courses.mutoon"),
-                    group: "$800",
-                    oneOnOne: "$1,500",
+                    group: "$67",
+                    oneOnOne: "$125",
                   },
                 ].map((course, i) => (
                   <div
@@ -71,7 +71,7 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                         </span>
                         <span className="font-medium">{course.group}</span>
                         <span className="text-[10px]">
-                          {t("bundles.labels.yr")}
+                          /mo
                         </span>
                       </div>
                       <div className="text-midnight/70 dark:text-cream/70">
@@ -80,7 +80,7 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                         </span>
                         <span className="font-medium">{course.oneOnOne}</span>
                         <span className="text-[10px]">
-                          {t("bundles.labels.yr")}
+                          /mo
                         </span>
                       </div>
                     </div>
@@ -97,33 +97,33 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                 {[
                   {
                     name: t("alacarte.courses.math"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                   {
                     name: t("alacarte.courses.science"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                   {
                     name: t("alacarte.courses.programming"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                   {
                     name: t("alacarte.courses.english"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                   {
                     name: t("alacarte.courses.ai"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                   {
                     name: t("alacarte.courses.history"),
-                    group: "$1,500",
-                    oneOnOne: "$2,000",
+                    group: "$125",
+                    oneOnOne: "$167",
                   },
                 ].map((course, i) => (
                   <div
@@ -140,7 +140,7 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                         </span>
                         <span className="font-medium">{course.group}</span>
                         <span className="text-[10px]">
-                          {t("bundles.labels.yr")}
+                          /mo
                         </span>
                       </div>
                       <div className="text-midnight/70 dark:text-cream/70">
@@ -149,7 +149,7 @@ export function AlaCarteSection({ t }: AlaCarteSectionProps) {
                         </span>
                         <span className="font-medium">{course.oneOnOne}</span>
                         <span className="text-[10px]">
-                          {t("bundles.labels.yr")}
+                          /mo
                         </span>
                       </div>
                     </div>

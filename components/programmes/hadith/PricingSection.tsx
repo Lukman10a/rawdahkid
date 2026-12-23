@@ -23,12 +23,12 @@ export default function PricingSection() {
           <h3 className="font-playfair text-2xl text-midnight dark:text-cream mb-2">
             {t("t31")}
           </h3>
-          <div className="font-cormorant text-5xl text-gold mb-6">
-            $800{" "}
-            <span className="text-xl text-midnight/60 dark:text-cream/60 font-sans">
-              {t("t32")}
-            </span>
-          </div>
+<div className="font-cormorant text-5xl text-gold mb-6">
+              $67{" "}
+              <span className="text-xl text-midnight/60 dark:text-cream/60 font-sans">
+                {t("t32")}
+              </span>
+            </div>
           <ul className="text-start space-y-4 mb-8">
             <li className="flex items-center gap-3">
               <CheckCircle className="w-5 h-5 text-gold" />
