@@ -28,7 +28,7 @@ export function PostHeroSection({ post }: PostHeroSectionProps) {
 
       <div className="max-w-7xl w-full mx-auto px-4 relative z-10 text-cream">
         <Link
-          href="/knowledge-hub"
+          href="/kids-hub"
           className="absolute top-0 left-4 text-xs font-bold uppercase tracking-widest text-white/60 hover:text-gold transition-colors flex items-center gap-2"
         >
           <ChevronLeft size={14} className="rtl:rotate-180" /> Back to Hub

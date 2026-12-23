@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Link } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
-import { Menu, X, ChevronDown, Calendar } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -117,7 +117,7 @@ export default function Navbar() {
                 <span className="absolute -bottom-1 inset-s-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
               </Link>
               <Link
-                href="/knowledge-hub"
+                href="/kids-hub"
                 className="text-midnight/ dark:text-cream/ hover:text-gold transition-colors text-sm uppercase tracking-wider relative group"
               >
                 {t("knowledgeHub")}
@@ -127,20 +127,11 @@ export default function Navbar() {
                 <LanguageSwitcher />
                 <ThemeToggle />
               </div>
-              {/* CTA — Book dominates, Enrol secondary */}
+              {/* CTA */}
               <div className="flex items-center gap-3">
-                <a
-                  href="https://calendly.com/markazulbayaan"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-gold text-midnight px-5 py-2 rounded-sm text-sm font-medium tracking-wide hover:bg-amber hover:scale-105 hover:shadow-lg transition-all duration-300 flex items-center gap-2"
-                >
-                  <Calendar className="w-4 h-4" />
-                  {t("bookCall")}
-                </a>
                 <Link
                   href="/enrol"
-                  className="border border-gold text-gold px-5 py-2 rounded-sm text-sm font-medium tracking-wide hover:bg-gold hover:text-midnight transition-all duration-300"
+                  className="bg-gold text-midnight px-5 py-2 rounded-sm text-sm font-medium tracking-wide hover:bg-amber hover:scale-105 hover:shadow-lg transition-all duration-300"
                 >
                   {t("enroll")}
                 </Link>
@@ -224,7 +215,7 @@ export default function Navbar() {
             {t("fees")}
           </Link>
           <Link
-            href="/knowledge-hub"
+            href="/kids-hub"
             onClick={() => setIsMobileMenuOpen(false)}
             className="text-3xl font-cinzel text-midnight dark:text-cream hover:text-gold transition-colors"
           >
@@ -236,20 +227,10 @@ export default function Navbar() {
             <ThemeToggle />
           </div>
           <div className="pt-8 w-full max-w-xs space-y-3">
-            <a
-              href="https://calendly.com/markazulbayaan"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="flex items-center justify-center gap-2 w-full bg-gold text-midnight text-center py-4 rounded-sm text-lg font-medium tracking-wide hover:bg-amber transition-colors"
-            >
-              <Calendar className="w-5 h-5" />
-              {t("bookCall")}
-            </a>
             <Link
               href="/enrol"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="block w-full border border-gold text-gold text-center py-4 rounded-sm text-lg font-medium tracking-wide hover:bg-gold hover:text-midnight transition-colors"
+              className="block w-full bg-gold text-midnight text-center py-4 rounded-sm text-lg font-medium tracking-wide hover:bg-amber transition-colors"
             >
               {t("enroll")}
             </Link>

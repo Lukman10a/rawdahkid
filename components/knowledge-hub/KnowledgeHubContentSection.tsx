@@ -102,7 +102,7 @@ export function KnowledgeHubContentSection() {
               transition={{ duration: 0.5 }}
               className="mb-20"
             >
-              <Link href={`/knowledge-hub/${featuredPost.id}`}>
+              <Link href={`/kids-hub/${featuredPost.id}`}>
                 <div className="group relative w-full h-125 md:h-150 rounded-sm overflow-hidden shadow-2xl cursor-pointer">
                   <div className="absolute inset-0 bg-midnight">
                     {featuredPost.image && (
@@ -183,7 +183,7 @@ export function KnowledgeHubContentSection() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                 >
                   <Link
-                    href={`/knowledge-hub/${post.id}`}
+                    href={`/kids-hub/${post.id}`}
                     className="group block h-full"
                   >
                     <div className="relative h-64 overflow-hidden rounded-sm mb-6 bg-gray-100 dark:bg-gray-800">

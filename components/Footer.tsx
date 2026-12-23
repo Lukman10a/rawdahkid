@@ -174,7 +174,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/knowledge-hub"
+                  href="/kids-hub"
                   className="text-midnight/ dark:text-cream/ hover:text-gold transition-colors opacity-80 hover:opacity-100 font-sans text-sm tracking-wide"
                 >
                   {t("knowledgeHub")}

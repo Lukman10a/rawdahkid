@@ -17,10 +17,10 @@ export function RelatedPostsSection({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between mb-12">
           <h3 className="font-cinzel text-3xl text-midnight dark:text-cream">
-            More from Knowledge Hub
+            More from Kids Hub
           </h3>
           <Link
-            href="/knowledge-hub"
+            href="/kids-hub"
             className="hidden sm:flex items-center gap-2 text-sm font-bold text-gold uppercase tracking-wider hover:gap-3 transition-all"
           >
             View All <ArrowRight size={16} className="rtl:rotate-180" />
@@ -30,7 +30,7 @@ export function RelatedPostsSection({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {relatedPosts.map((related, idx) => (
             <Link
-              href={`/knowledge-hub/${related.id}`}
+              href={`/kids-hub/${related.id}`}
               key={idx}
               className="group block"
             >

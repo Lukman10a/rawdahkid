@@ -4,6 +4,7 @@ import { DuplicateEmailError, ValidationError, DbError } from "@/lib/repositorie
 import { sendRegistrationConfirmation } from "@/lib/email/resend";
 import { toE164 } from "@/lib/services/registration.service";
 import { countries } from "@/lib/countries";
+import { appendRegistrationToSheet, localeFromReferer, registrationRowFromPayload } from "@/lib/sheets/appendRow";
 
 export const runtime = "nodejs";
 
@@ -45,6 +46,7 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json({ success: false, message: "Invalid JSON" }, { status: 400 });
   }
+  const locale = localeFromReferer(request.headers.get("referer"));
 
   // Fallback to legacy proxy if Supabase not configured (dev before setup)
   if (!hasSupabaseEnv()) {
@@ -58,6 +60,9 @@ export async function POST(request: Request) {
       });
       const contentType = upstreamResponse.headers.get("content-type") || "application/json";
       const body = await upstreamResponse.text();
+      if (upstreamResponse.ok) {
+        await appendRegistrationToSheet(registrationRowFromPayload(payload, { locale }));
+      }
       return new NextResponse(body, {
         status: upstreamResponse.status,
         headers: { "Content-Type": contentType },
@@ -150,6 +155,15 @@ export async function POST(request: Request) {
     // D1 non-blocking dual-write
     void dualWriteLegacy(payload);
 
+    // Google Sheets copy runs alongside the email; it never throws, so it can't fail the request.
+    const sheetSync = appendRegistrationToSheet(
+      registrationRowFromPayload(payload, {
+        phone: phoneE164,
+        cityCountry: [city, countryCode].filter(Boolean).join(", "),
+        locale,
+      }),
+    );
+
     // Email (non-blocking success, but we await to report emailSent)
     let emailSent = false;
     try {
@@ -163,6 +177,7 @@ export async function POST(request: Request) {
     } catch (err) {
       console.error("[email] send failed", err);
     }
+    await sheetSync;
 
     return NextResponse.json(
       { success: true, message: "Student registered successfully", data: row, emailSent },
